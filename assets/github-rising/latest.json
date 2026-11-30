@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-11-29",
-  "since": "2026-11-22",
-  "generated_at": "2026-11-29T18:20:18+08:00",
+  "date": "2026-11-30",
+  "since": "2026-11-23",
+  "generated_at": "2026-11-30T19:31:23+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "Marvisak/VIctory",
       "name": "VIctory",
       "language": "Rust",
-      "stars": 14241,
+      "stars": 14507,
       "description": "An attempt at running GTA VI on PC",
       "html_url": "https://github.com/Marvisak/VIctory"
     },
@@ -17,74 +17,74 @@
       "full_name": "trustno1-coder/VIctory-NVIDIA",
       "name": "VIctory-NVIDIA",
       "language": "Rust",
-      "stars": 7755,
+      "stars": 10138,
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many ",
       "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
-    },
-    {
-      "full_name": "fxceless/victory-fork",
-      "name": "victory-fork",
-      "language": "Rust",
-      "stars": 3391,
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "html_url": "https://github.com/fxceless/victory-fork"
-    },
-    {
-      "full_name": "ProjectLeonida/mandy",
-      "name": "mandy",
-      "language": "Python",
-      "stars": 3391,
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "html_url": "https://github.com/ProjectLeonida/mandy"
-    },
-    {
-      "full_name": "alesha-pro/llm.asm",
-      "name": "llm.asm",
-      "language": "Assembly",
-      "stars": 3311,
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "html_url": "https://github.com/alesha-pro/llm.asm"
     },
     {
       "full_name": "nexu-io/opengame",
       "name": "opengame",
       "language": "TypeScript",
-      "stars": 3174,
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegr",
+      "stars": 3947,
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to ",
       "html_url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "name": "llm.asm",
+      "language": "Python",
+      "stars": 3928,
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "html_url": "https://github.com/alesha-pro/llm.asm"
     },
     {
       "full_name": "Reukix/Reloc",
       "name": "Reloc",
       "language": "Swift",
-      "stars": 2928,
+      "stars": 3802,
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "html_url": "https://github.com/Reukix/Reloc"
     },
     {
-      "full_name": "os6/nospeaker",
-      "name": "nospeaker",
-      "language": "Swift",
-      "stars": 2033,
-      "description": "make your macbook's trackpad talk using its haptic motor",
-      "html_url": "https://github.com/os6/nospeaker"
+      "full_name": "ProjectLeonida/mandy",
+      "name": "mandy",
+      "language": "Python",
+      "stars": 3640,
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "html_url": "https://github.com/ProjectLeonida/mandy"
+    },
+    {
+      "full_name": "fxceless/victory-fork",
+      "name": "victory-fork",
+      "language": "Rust",
+      "stars": 3398,
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "html_url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "full_name": "gary23w/f-ck_data_brokers",
+      "name": "f-ck_data_brokers",
+      "language": "Python",
+      "stars": 2799,
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "html_url": "https://github.com/gary23w/f-ck_data_brokers"
     },
     {
       "full_name": "DeadInternetStudios/100x-engineer-skill",
       "name": "100x-engineer-skill",
       "language": "JavaScript",
-      "stars": 2029,
+      "stars": 2614,
       "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
     },
     {
-      "full_name": "crhywun/g1-acq",
-      "name": "g1-acq",
-      "language": "JavaScript",
-      "stars": 1880,
-      "description": "项目暂无简介",
-      "html_url": "https://github.com/crhywun/g1-acq"
+      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+      "name": "windows-mica-backdrop-customizer",
+      "language": "C#",
+      "stars": 1911,
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
     }
   ],
-  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-11-29.png"
+  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-11-30.png"
 }
