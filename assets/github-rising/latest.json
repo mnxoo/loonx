@@ -1,90 +1,90 @@
 {
   "version": 2,
-  "date": "2026-12-03",
-  "since": "2026-11-26",
-  "generated_at": "2026-12-03T08:25:33+08:00",
+  "date": "2026-12-05",
+  "since": "2026-11-28",
+  "generated_at": "2026-12-05T18:39:33+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
-      "full_name": "QuixiAI/nvdriver",
-      "name": "nvdriver",
+      "full_name": "wrong-nebula/forma",
+      "name": "forma",
       "language": "Rust",
-      "stars": 5642,
-      "description": "项目暂无简介",
-      "html_url": "https://github.com/QuixiAI/nvdriver"
+      "stars": 8435,
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "html_url": "https://github.com/wrong-nebula/forma"
     },
     {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "name": "f-ck_data_brokers",
-      "language": "Python",
-      "stars": 4092,
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers"
-    },
-    {
-      "full_name": "readmet3xt-lab/foxhound",
-      "name": "foxhound",
-      "language": "Rust",
-      "stars": 3254,
-      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; con",
-      "html_url": "https://github.com/readmet3xt-lab/foxhound"
-    },
-    {
-      "full_name": "sol1560/Captae",
-      "name": "Captae",
-      "language": "Rust",
-      "stars": 1772,
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "html_url": "https://github.com/sol1560/Captae"
+      "full_name": "mxhm11cr/WSM",
+      "name": "WSM",
+      "language": "C++",
+      "stars": 3448,
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "html_url": "https://github.com/mxhm11cr/WSM"
     },
     {
       "full_name": "Nwflower/Reims-Go",
       "name": "Reims-Go",
       "language": "Go",
-      "stars": 1766,
+      "stars": 2434,
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "html_url": "https://github.com/Nwflower/Reims-Go"
-    },
-    {
-      "full_name": "beautifulrem/tdl-next",
-      "name": "tdl-next",
-      "language": "Rust",
-      "stars": 1763,
-      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "html_url": "https://github.com/beautifulrem/tdl-next"
     },
     {
       "full_name": "lobomfz/VIctory-xmem",
       "name": "VIctory-xmem",
       "language": "Rust",
-      "stars": 1534,
+      "stars": 2159,
       "description": "项目暂无简介",
       "html_url": "https://github.com/lobomfz/VIctory-xmem"
     },
     {
-      "full_name": "DoubleGhosty/cool_fox",
-      "name": "cool_fox",
-      "language": "Rust",
-      "stars": 1281,
-      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-      "html_url": "https://github.com/DoubleGhosty/cool_fox"
+      "full_name": "luka0x12/Lyra",
+      "name": "Lyra",
+      "language": "Python",
+      "stars": 1550,
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "html_url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "name": "uncensored-nsfw-ai-zh",
+      "language": "HTML",
+      "stars": 1237,
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
     },
     {
       "full_name": "Wangdev0/ebti",
       "name": "ebti",
       "language": "TypeScript",
-      "stars": 1160,
+      "stars": 1162,
       "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "html_url": "https://github.com/Wangdev0/ebti"
     },
     {
-      "full_name": "gokayfem/glsl-studies",
-      "name": "glsl-studies",
-      "language": "GLSL",
-      "stars": 1122,
-      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "html_url": "https://github.com/gokayfem/glsl-studies"
+      "full_name": "EchoStretch/kstuff-ng",
+      "name": "kstuff-ng",
+      "language": "C",
+      "stars": 1132,
+      "description": "项目暂无简介",
+      "html_url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "full_name": "DEEIX-AI/cpui",
+      "name": "cpui",
+      "language": "Rust",
+      "stars": 1119,
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "html_url": "https://github.com/DEEIX-AI/cpui"
+    },
+    {
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "name": "fuck_baidunetdisk",
+      "language": "Go",
+      "stars": 1016,
+      "description": "去你妈的限速，百度网盘不限速下载",
+      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk"
     }
   ],
-  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-03.png"
+  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-05.png"
 }
