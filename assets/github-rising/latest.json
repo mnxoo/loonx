@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "date": "2026-12-05",
-  "since": "2026-11-28",
-  "generated_at": "2026-12-05T18:39:33+08:00",
+  "date": "2026-12-06",
+  "since": "2026-11-29",
+  "generated_at": "2026-12-06T18:19:18+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "wrong-nebula/forma",
       "name": "forma",
       "language": "Rust",
-      "stars": 8435,
+      "stars": 10531,
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "html_url": "https://github.com/wrong-nebula/forma"
     },
@@ -17,74 +17,74 @@
       "full_name": "mxhm11cr/WSM",
       "name": "WSM",
       "language": "C++",
-      "stars": 3448,
+      "stars": 3957,
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "html_url": "https://github.com/mxhm11cr/WSM"
     },
     {
-      "full_name": "Nwflower/Reims-Go",
-      "name": "Reims-Go",
-      "language": "Go",
-      "stars": 2434,
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "html_url": "https://github.com/Nwflower/Reims-Go"
+      "full_name": "gamingwithhomie/larp",
+      "name": "larp",
+      "language": "HLSL",
+      "stars": 3526,
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "html_url": "https://github.com/gamingwithhomie/larp"
     },
     {
-      "full_name": "lobomfz/VIctory-xmem",
-      "name": "VIctory-xmem",
+      "full_name": "openai/mcpfs",
+      "name": "mcpfs",
       "language": "Rust",
-      "stars": 2159,
-      "description": "项目暂无简介",
-      "html_url": "https://github.com/lobomfz/VIctory-xmem"
+      "stars": 2126,
+      "description": "MCP Filesystem Tools",
+      "html_url": "https://github.com/openai/mcpfs"
     },
     {
       "full_name": "luka0x12/Lyra",
       "name": "Lyra",
       "language": "Python",
-      "stars": 1550,
+      "stars": 1669,
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "html_url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "name": "mit-institute-free-ai-api",
+      "language": "其他",
+      "stars": 1287,
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
     },
     {
       "full_name": "paipiange/uncensored-nsfw-ai-zh",
       "name": "uncensored-nsfw-ai-zh",
       "language": "HTML",
-      "stars": 1237,
+      "stars": 1275,
       "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
     },
     {
-      "full_name": "Wangdev0/ebti",
-      "name": "ebti",
-      "language": "TypeScript",
-      "stars": 1162,
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "html_url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-      "full_name": "EchoStretch/kstuff-ng",
-      "name": "kstuff-ng",
-      "language": "C",
-      "stars": 1132,
-      "description": "项目暂无简介",
-      "html_url": "https://github.com/EchoStretch/kstuff-ng"
-    },
-    {
-      "full_name": "DEEIX-AI/cpui",
-      "name": "cpui",
-      "language": "Rust",
-      "stars": 1119,
-      "description": "Native desktop apps in Rust, rendered on the CPU.",
-      "html_url": "https://github.com/DEEIX-AI/cpui"
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "name": "blender-ai-mcp-addon",
+      "language": "其他",
+      "stars": 1268,
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
     },
     {
       "full_name": "Futureppo/fuck_baidunetdisk",
       "name": "fuck_baidunetdisk",
       "language": "Go",
-      "stars": 1016,
+      "stars": 1222,
       "description": "去你妈的限速，百度网盘不限速下载",
       "html_url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "full_name": "EchoStretch/kstuff-ng",
+      "name": "kstuff-ng",
+      "language": "C",
+      "stars": 1194,
+      "description": "项目暂无简介",
+      "html_url": "https://github.com/EchoStretch/kstuff-ng"
     }
   ],
-  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-05.png"
+  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-06.png"
 }
