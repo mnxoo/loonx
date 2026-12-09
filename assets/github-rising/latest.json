@@ -1,23 +1,23 @@
 {
   "version": 2,
-  "date": "2026-12-08",
-  "since": "2026-12-01",
-  "generated_at": "2026-12-08T21:10:43+08:00",
+  "date": "2026-12-09",
+  "since": "2026-12-02",
+  "generated_at": "2026-12-09T22:49:15+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "wrong-nebula/sculta",
       "name": "sculta",
       "language": "Rust",
-      "stars": 13470,
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 14979,
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "html_url": "https://github.com/wrong-nebula/sculta"
     },
     {
       "full_name": "larpcity/larp",
       "name": "larp",
       "language": "HLSL",
-      "stars": 10769,
+      "stars": 13434,
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "html_url": "https://github.com/larpcity/larp"
     },
@@ -25,7 +25,7 @@
       "full_name": "mxhm11cr/WSM",
       "name": "WSM",
       "language": "C++",
-      "stars": 5504,
+      "stars": 6289,
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "html_url": "https://github.com/mxhm11cr/WSM"
     },
@@ -33,58 +33,58 @@
       "full_name": "HKUDS/Game-Anything",
       "name": "Game-Anything",
       "language": "JavaScript",
-      "stars": 3250,
+      "stars": 4188,
       "description": "Game-Anything: Play Games. Learn Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything"
     },
     {
-      "full_name": "openai/mcpfs",
-      "name": "mcpfs",
-      "language": "Rust",
-      "stars": 3101,
-      "description": "MCP Filesystem Tools",
-      "html_url": "https://github.com/openai/mcpfs"
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "name": "awesome-claude-trading",
+      "language": "Python",
+      "stars": 2757,
+      "description": "Curated list of awesome Claude trading resources.",
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading"
     },
     {
       "full_name": "MiniMax-AI/MFlashKV",
       "name": "MFlashKV",
       "language": "C++",
-      "stars": 2159,
+      "stars": 2570,
       "description": "项目暂无简介",
       "html_url": "https://github.com/MiniMax-AI/MFlashKV"
-    },
-    {
-      "full_name": "luka0x12/Lyra",
-      "name": "Lyra",
-      "language": "Python",
-      "stars": 1855,
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "html_url": "https://github.com/luka0x12/Lyra"
     },
     {
       "full_name": "xikhar/pixelcore",
       "name": "pixelcore",
       "language": "JavaScript",
-      "stars": 1775,
+      "stars": 2190,
       "description": "An Agent Skill for making pixel art games and animations",
       "html_url": "https://github.com/xikhar/pixelcore"
     },
     {
-      "full_name": "paipiange/uncensored-nsfw-ai-zh",
-      "name": "uncensored-nsfw-ai-zh",
-      "language": "HTML",
-      "stars": 1398,
-      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+      "full_name": "luka0x12/Lyra",
+      "name": "Lyra",
+      "language": "Python",
+      "stars": 1909,
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "html_url": "https://github.com/luka0x12/Lyra"
     },
     {
-      "full_name": "google-deepmind/formal-papers",
-      "name": "formal-papers",
-      "language": "Lean",
-      "stars": 1364,
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "html_url": "https://github.com/google-deepmind/formal-papers"
+      "full_name": "sai2fast/zword",
+      "name": "zword",
+      "language": "Rust",
+      "stars": 1693,
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "html_url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "full_name": "atomsprout/vphone-windows",
+      "name": "vphone-windows",
+      "language": "PowerShell",
+      "stars": 1475,
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "html_url": "https://github.com/atomsprout/vphone-windows"
     }
   ],
-  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-08.png"
+  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-09.png"
 }
