@@ -2,22 +2,30 @@
   "version": 2,
   "date": "2026-12-13",
   "since": "2026-12-06",
-  "generated_at": "2026-12-13T00:52:53+08:00",
+  "generated_at": "2026-12-13T23:56:59+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "tiann/iDroid",
       "name": "iDroid",
       "language": "C++",
-      "stars": 9689,
+      "stars": 11158,
       "description": "Open an app. You're in iOS.",
       "html_url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "full_name": "skuza-oss/vodka",
+      "name": "vodka",
+      "language": "HLSL",
+      "stars": 7371,
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:",
+      "html_url": "https://github.com/skuza-oss/vodka"
     },
     {
       "full_name": "HKUDS/Game-Anything",
       "name": "Game-Anything",
       "language": "JavaScript",
-      "stars": 6437,
+      "stars": 6914,
       "description": "Game-Anything: Play Games. Learn Anything",
       "html_url": "https://github.com/HKUDS/Game-Anything"
     },
@@ -25,23 +33,15 @@
       "full_name": "51bodila/all-uncensored-ai",
       "name": "all-uncensored-ai",
       "language": "Python",
-      "stars": 5580,
+      "stars": 6097,
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "html_url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
-      "full_name": "skuza-oss/vodka",
-      "name": "vodka",
-      "language": "HLSL",
-      "stars": 5037,
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community:",
-      "html_url": "https://github.com/skuza-oss/vodka"
     },
     {
       "full_name": "RitOnchain/awesome-claude-trading",
       "name": "awesome-claude-trading",
       "language": "Python",
-      "stars": 4408,
+      "stars": 4499,
       "description": "Curated list of awesome Claude trading resources.",
       "html_url": "https://github.com/RitOnchain/awesome-claude-trading"
     },
@@ -49,39 +49,39 @@
       "full_name": "51bodila/quant-trading-math",
       "name": "quant-trading-math",
       "language": "Python",
-      "stars": 3630,
+      "stars": 3732,
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "html_url": "https://github.com/51bodila/quant-trading-math"
-    },
-    {
-      "full_name": "Misakago/langcore-live2d-studio",
-      "name": "langcore-live2d-studio",
-      "language": "TypeScript",
-      "stars": 2857,
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "html_url": "https://github.com/Misakago/langcore-live2d-studio"
-    },
-    {
-      "full_name": "QwenLM/Qwen-SVG",
-      "name": "Qwen-SVG",
-      "language": "其他",
-      "stars": 2842,
-      "description": "项目暂无简介",
-      "html_url": "https://github.com/QwenLM/Qwen-SVG"
     },
     {
       "full_name": "anshpay/simbox",
       "name": "simbox",
       "language": "Python",
-      "stars": 2719,
+      "stars": 3075,
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "html_url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "full_name": "QwenLM/Qwen-SVG",
+      "name": "Qwen-SVG",
+      "language": "其他",
+      "stars": 3055,
+      "description": "项目暂无简介",
+      "html_url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "full_name": "Misakago/langcore-live2d-studio",
+      "name": "langcore-live2d-studio",
+      "language": "TypeScript",
+      "stars": 3050,
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "html_url": "https://github.com/Misakago/langcore-live2d-studio"
     },
     {
       "full_name": "sai2fast/zword",
       "name": "zword",
       "language": "Rust",
-      "stars": 2640,
+      "stars": 2743,
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "html_url": "https://github.com/sai2fast/zword"
     }
