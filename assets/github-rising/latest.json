@@ -2,38 +2,38 @@
   "version": 2,
   "date": "2026-12-16",
   "since": "2026-12-09",
-  "generated_at": "2026-12-16T05:37:52+08:00",
+  "generated_at": "2026-12-16T21:27:17+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "tiann/iDroid",
       "name": "iDroid",
       "language": "C++",
-      "stars": 13906,
+      "stars": 14472,
       "description": "Open an app. You're in iOS.",
       "html_url": "https://github.com/tiann/iDroid"
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "name": "all-uncensored-ai",
-      "language": "Python",
-      "stars": 6986,
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "html_url": "https://github.com/51bodila/all-uncensored-ai"
     },
     {
       "full_name": "walidboulanouar/freefall",
       "name": "freefall",
       "language": "Python",
-      "stars": 5769,
+      "stars": 13947,
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "html_url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "full_name": "51bodila/all-uncensored-ai",
+      "name": "all-uncensored-ai",
+      "language": "Python",
+      "stars": 7087,
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "html_url": "https://github.com/51bodila/all-uncensored-ai"
     },
     {
       "full_name": "51bodila/quant-trading-math",
       "name": "quant-trading-math",
       "language": "Python",
-      "stars": 3982,
+      "stars": 4026,
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "html_url": "https://github.com/51bodila/quant-trading-math"
     },
@@ -41,7 +41,7 @@
       "full_name": "Misakago/langcore-live2d-studio",
       "name": "langcore-live2d-studio",
       "language": "TypeScript",
-      "stars": 3429,
+      "stars": 3509,
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "html_url": "https://github.com/Misakago/langcore-live2d-studio"
     },
@@ -49,7 +49,7 @@
       "full_name": "RitOnchain/awesome-free-ai-apis",
       "name": "awesome-free-ai-apis",
       "language": "Python",
-      "stars": 2947,
+      "stars": 3022,
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
     },
@@ -57,7 +57,7 @@
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
       "name": "ACE-Music-V1-Flash",
       "language": "Python",
-      "stars": 2679,
+      "stars": 2842,
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     },
@@ -65,7 +65,7 @@
       "full_name": "anomalyco/blood",
       "name": "blood",
       "language": "其他",
-      "stars": 2050,
+      "stars": 2173,
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "html_url": "https://github.com/anomalyco/blood"
     },
@@ -73,7 +73,7 @@
       "full_name": "petergpt/cpp-3d-styles",
       "name": "cpp-3d-styles",
       "language": "C++",
-      "stars": 1943,
+      "stars": 2057,
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "html_url": "https://github.com/petergpt/cpp-3d-styles"
     },
@@ -81,7 +81,7 @@
       "full_name": "anomalyco/tear",
       "name": "tear",
       "language": "TypeScript",
-      "stars": 1887,
+      "stars": 1934,
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "html_url": "https://github.com/anomalyco/tear"
     }
