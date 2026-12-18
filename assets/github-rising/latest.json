@@ -1,31 +1,23 @@
 {
   "version": 2,
-  "date": "2026-12-17",
-  "since": "2026-12-10",
-  "generated_at": "2026-12-17T16:24:17+08:00",
+  "date": "2026-12-18",
+  "since": "2026-12-11",
+  "generated_at": "2026-12-18T16:11:18+08:00",
   "sort": "total_stars_of_repositories_created_last_7_days",
   "items": [
     {
       "full_name": "walidboulanouar/freefall",
       "name": "freefall",
       "language": "Python",
-      "stars": 21645,
+      "stars": 27581,
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "html_url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "full_name": "51bodila/all-uncensored-ai",
-      "name": "all-uncensored-ai",
-      "language": "Python",
-      "stars": 7205,
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "html_url": "https://github.com/51bodila/all-uncensored-ai"
     },
     {
       "full_name": "saadkamal/opensky",
       "name": "opensky",
       "language": "JavaScript",
-      "stars": 3725,
+      "stars": 5138,
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "html_url": "https://github.com/saadkamal/opensky"
     },
@@ -33,23 +25,23 @@
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
       "name": "ACE-Music-V1-Flash",
       "language": "Python",
-      "stars": 3556,
+      "stars": 4297,
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-      "full_name": "RitOnchain/awesome-free-ai-apis",
-      "name": "awesome-free-ai-apis",
-      "language": "Python",
-      "stars": 3072,
-      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "html_url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+      "full_name": "lymvista/DeskDive",
+      "name": "DeskDive",
+      "language": "Rust",
+      "stars": 2512,
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "html_url": "https://github.com/lymvista/DeskDive"
     },
     {
       "full_name": "anomalyco/blood",
       "name": "blood",
       "language": "其他",
-      "stars": 2299,
+      "stars": 2413,
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "html_url": "https://github.com/anomalyco/blood"
     },
@@ -57,7 +49,7 @@
       "full_name": "lostfnm/hotd0g",
       "name": "hotd0g",
       "language": "Objective-C",
-      "stars": 2188,
+      "stars": 2326,
       "description": "项目暂无简介",
       "html_url": "https://github.com/lostfnm/hotd0g"
     },
@@ -65,26 +57,34 @@
       "full_name": "petergpt/cpp-3d-styles",
       "name": "cpp-3d-styles",
       "language": "C++",
-      "stars": 2136,
+      "stars": 2233,
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "html_url": "https://github.com/petergpt/cpp-3d-styles"
     },
     {
-      "full_name": "anomalyco/tear",
-      "name": "tear",
-      "language": "TypeScript",
-      "stars": 1972,
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "html_url": "https://github.com/anomalyco/tear"
+      "full_name": "SirilLM/siri-llm",
+      "name": "siri-llm",
+      "language": "JavaScript",
+      "stars": 1816,
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "html_url": "https://github.com/SirilLM/siri-llm"
     },
     {
-      "full_name": "lymvista/DeskDive",
-      "name": "DeskDive",
-      "language": "Rust",
-      "stars": 1596,
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "html_url": "https://github.com/lymvista/DeskDive"
+      "full_name": "azakhary/humanoit",
+      "name": "humanoit",
+      "language": "JavaScript",
+      "stars": 1803,
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "html_url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "full_name": "huami1314/Facet",
+      "name": "Facet",
+      "language": "Swift",
+      "stars": 1292,
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "html_url": "https://github.com/huami1314/Facet"
     }
   ],
-  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-17.png"
+  "poster_url": "https://raw.githubusercontent.com/GavinDong3600/loonx/main/assets/github-rising/2026-12-18.png"
 }
